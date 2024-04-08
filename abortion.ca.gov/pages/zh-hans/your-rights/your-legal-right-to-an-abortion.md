@@ -4,7 +4,7 @@ description: 在加州，您拥有合法的权利，选择在生产之前进行�
 keywords: 权利, 法律, 拒绝人工流产, 人工流产法律
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: zh-hans
 ---
 
 根据加州法律，加州的任何孕妇都拥有选择在生产之前进行人工流产的合法权利。当医生确定胎儿可以在没有极端医疗措施的情况下生活在子宫外时，怀孕变得可行。

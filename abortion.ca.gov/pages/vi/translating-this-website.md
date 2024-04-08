@@ -4,7 +4,7 @@ description: Trang web này được cung cấp bằng một số ngôn ngữ. T
 keywords: dịch, tiếng Tây Ban Nha, tiếng Trung, tiếng Tagalog, tiếng Việt, tiếng Hàn
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: vi
 ---
 
 Chúng tôi quan tâm đến việc cung cấp cách thức để tất cả mọi người đều có thể tiếp cận những thông tin trên trang web này. Trong đó có bao gồm cách thức tiếp cận hỗ trợ về ngôn ngữ.

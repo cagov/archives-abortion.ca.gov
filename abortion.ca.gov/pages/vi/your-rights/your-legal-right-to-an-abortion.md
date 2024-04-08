@@ -4,7 +4,7 @@ description: Ở California, quý vị có quyền hợp pháp để chọn phá
 keywords: các quyền, luật, các luật, từ chối phá thai, các luật về phá thai
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: vi
 ---
 
 Theo luật California, bất kỳ ai ở California đang mang thai đều có quyền hợp pháp để chọn phá thai trước khi thai nhi có thể sống được.  Thai nhi được coi là có thể sống được khi bác sĩ xác định rằng bào thai có thể sống bên ngoài tử cung mà không cần các biện pháp y tế chuyên sâu.

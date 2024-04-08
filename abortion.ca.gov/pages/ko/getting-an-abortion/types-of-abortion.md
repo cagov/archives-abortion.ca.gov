@@ -4,7 +4,7 @@ description: 낙태 옵션은 임신 단계와 선택한 제공자에 따라 달
 keywords: 약물 낙태, 클리닉 내 낙태
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: ko
 ---
 낙태에는 *약물 낙태*와 *클리닉 내 절차*의 두 가지 주요 옵션이 있습니다. 옵션은 [임신 단계](/getting-an-abortion/about-abortion/#pregnancy-stages)와 선택한 제공자에 따라 달라질 수 있습니다.
 

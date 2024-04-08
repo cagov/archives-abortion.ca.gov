@@ -4,7 +4,7 @@ description: 낙태가 무엇인지, 임신 단계, 낙태 제공자의 유형, 
 keywords: 낙태 정의, 삼분기, 생존 가능성, 생존 능력, 제공자
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: ko
 ---
 낙태는 임신을 중단하는 절차입니다. 낙태는 일반적으로 자격을 갖춘 의료 서비스 제공자가 수행할 때 안전합니다.
 

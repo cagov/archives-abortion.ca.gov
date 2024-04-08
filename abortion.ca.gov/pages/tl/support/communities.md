@@ -4,7 +4,7 @@ description: Ang ilang komunidad ay maaaring may mga natatanging pangangailangan
 keywords: mga imigrante, hindi dokumentado, Ingles ang pangalawang wika
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: tl
 ---
 Ang ilang komunidad ay maaaring may mga natatanging pangangailangan sa pagkakaroon ng access sa pangangalaga sa pagpapalaglag.
 

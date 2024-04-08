@@ -1,61 +1,74 @@
 ---
-title: QuÈ est· haciendo California para proteger el acceso al aborto
-description: Siguiendo Dobbs v. Jackson Women's Health Organization, California, actuÛ r·pidamente para proteger los derechos y el acceso al aborto.
-keywords: acciÛn, ley, leyes, leyes sobre el aborto
+title: Qu√© est√° haciendo California para proteger el acceso al aborto
+description: Despu√©s del caso de Dobbs v. Jackson, la Organizaci√≥n de Salud de la Mujer de California actu√≥ r√°pidamente para proteger el derecho y el acceso al aborto.
+keywords: acci√≥n, ley, leyes, leyes sobre el aborto
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: es
 ---
 
-Tras el fallo de la Corte Suprema de EE. UU. en el caso _Dobbs contra la OrganizaciÛn de Salud de la Mujer de Jackson_, California actuÛ con rapidez para proteger los derechos y el acceso al aborto.
+California ha actuado r√°pidamente para proteger el derecho al aborto cuando la Corte Suprema de Estados Unidos revoc√≥ _Roe vs Wade_. California protege a los pacientes y a los proveedores mediante medidas ejecutivas, legislaci√≥n, una enmienda constitucional y una inversi√≥n presupuestaria de m√°s de $200 millones de d√≥lares para ampliar el acceso a servicios seguros y accesibles.
 
-## ProtecciÛn de pacientes, proveedores y partidarios
+Adem√°s, California contin√∫a promulgando nuevas leyes y pol√≠ticas para proteger a√∫n m√°s el acceso, los pacientes y los proveedores aqu√≠ y para quienes viajan al estado para recibir atenci√≥n.
 
-- Los votantes de California aprobaron la [Propuesta 1](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%201.1.&article=I), que consagra explÌcitamente en la ConstituciÛn del estado el derecho a elegir abortar.
-- El gobernador Newsom emitiÛ la [Orden ejecutiva N-12-22](https://www.gov.ca.gov/wp-content/uploads/2022/06/6.27.22-EO-N-12-22-Reproductive-Freedom.pdf?emrc=4e1397), la cual:
-  - ProhÌbe a las agencias estatales cooperar con medidas contra el aborto de otros estados, como impedir que las agencias estatales compartan registros mÈdicos, datos de pacientes y otro tipo de informaciÛn en respuesta a consultas o investigaciones iniciadas por otros estados o personas de esos estados que pretendan restringir el acceso a la atenciÛn al aborto, y
-  - Adopta la polÌtica de rechazar las solicitudes de extradiciÛn de otros estados relacionadas con abortos legales en California.
-- La legislatura y el gobernador aprobaron varios proyectos de ley:
-  - [El proyecto de ley (Assembly Bill, AB) 1242](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB1242) pretende impedir que las agencias del orden p˙blico y las empresas de California cooperen con entidades de otros estados en relaciÛn con los abortos legales en California.
-  - El [AB 1666](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB1666) pretende proteger a las personas o las entidades de California de la responsabilidad civil por proporcionar, asistir o recibir atenciÛn al aborto en el estado.
-  - El [AB 2091](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2091) pretende mantener la privacidad de la informaciÛn mÈdica sobre el aborto incluso en respuesta a un citatorio o solicitud de otro estado.
-  - El [AB 2223](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2223) pretende proteger a las personas de responsabilidades penales y civiles cuando pierden un embarazo.
-- El Departamento de Servicios de AtenciÛn MÈdica emitiÛ la Carta para Todos los Planes (All Plan Letter, APL) [22-022](https://www.dhcs.ca.gov/formsandpubs/Documents/MMCDAPLsandPolicyLetters/APL2022/APL22-022.pdf) para recordar a los planes de atenciÛn mÈdica administrada por Medi-Cal que deben:
-  - Cubrir la atenciÛn al aborto sin imponer obst·culos para el acceso
-  - Permitir que las afiliadas vayan a cualquier proveedor de Medi-Cal para recibir atenciÛn al aborto
-  - Ayudar a las afiliadas a encontrar un proveedor de atenciÛn al aborto si un proveedor de atenciÛn mÈdica no ofrece servicios de atenciÛn al aborto
-  - Pagar a los proveedores de servicios de aborto fuera de la red no menos de la tarifa por servicio de Medi-Cal
-- El Departamento de AtenciÛn MÈdica Administrada emitiÛ <a href="https://www.dmhc.ca.gov/Portals/0/Docs/OPL/APL%2022-027%20-%20Timely%20Access%20to%20Emergent%20and%20Urgent%20Services%20When%20an%20Enrollee%20is%20Outside%20of%20California%20(11_7_2022).pdf?ver=gUSuuoAmq1l2ibE3R6iOWQ%3d%3d">la APL 22-027</a> para recordar a todos los planes de salud de California que deben proporcionar acceso oportuno a los servicios mÈdicos b·sicos mÈdicamente necesarios cuando los miembros del plan se encuentren fuera de California. Esto incluye la atenciÛn al aborto.
-- El Departamento de Seguros emitiÛ el [BoletÌn 2022-7](https://www.insurance.ca.gov/0250-insurers/0300-insurers/0200-bulletins/bulletin-notices-commiss-opinion/upload/Bulletin-2022-7-Coverage-for-Abortion-and-Abortion-Related-Health-Care-Services.pdf) para aclarar lo siguiente:
-  - La atenciÛn al aborto es un servicio b·sico de atenciÛn mÈdica.
-  - La medicaciÛn para la atenciÛn al aborto tambiÈn debe cubierta como parte del beneficio de medicamentos recetados para pacientes ambulatorios de una aseguradora.
-  - Las farmacias de California estar·n certificadas para dispensar medicamentos para el aborto a principios de 2023.
-  - A partir del 1.∫ de enero de 2023, las aseguradoras no podr·n imponer costos compartidos para la atenciÛn al aborto y los servicios relacionados, ni control o revisiÛn de la utilizaciÛn para cubrir los servicios de atenciÛn al aborto ambulatorios.
-- El Departamento de Justicia publicÛ una <a href="https://oag.ca.gov/system/files/attachments/press-docs/Consumer Alert - Abortion Privacy.pdf">alerta al consumidor</a> con las medidas que pueden tomar las personas para proteger mejor su privacidad cuando acceden a la atenciÛn al aborto.
-- El Departamento de Justicia creÛ un nuevo [formulario de queja del consumidor](https://oag.ca.gov/crisis-pregnancy-center-complaint) para los californianos que hayan sido vÌctimas u objetivo de fraudes, engaÒos o conductas injustas o ilÌcitas por parte de clÌnicas falsas (tambiÈn conocidas como centros para embarazos en crisis).
+## Protegiendo a los pacientes, proveedores y personas que los apoyan
 
-## AmpliaciÛn del acceso a los servicios
+- Los votantes de California aprobaron la [Proposici√≥n 1] (https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS¬ßionNum=SEC.%201.1.&article=I), la cual consagra expl√≠citamente en la constituci√≥n estatal el derecho a elegir abortar.
+- El Gobernador Newsom emiti√≥ la [Orden ejecutiva N-12-22] (https://www.gov.ca.gov/wp-content/uploads/2022/06/6.27.22-EO-N-12-22-Reproductive-Freedom.pdf?emrc=4e1397), la cual:
+  - Proh√≠be a las agencias estatales cooperar con acciones de aborto fuera del estado, como impedir que las agencias estatales compartan registros m√©dicos, datos de pacientes y otra informaci√≥n en respuesta a consultas o investigaciones presentadas por otros estados o personas de esos estados que buscan restringir el acceso a la atenci√≥n del aborto; y
+  - Adopta una pol√≠tica de rechazo de las solicitudes de extradici√≥n de otros estados relacionadas con abortos legales en California.
+- En el 2022, California promulg√≥ varios proyectos de ley:
+  - [AB 1242](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB1242) busca impedir que el cumplimeinto de la ley y las empresas de California que cooperen con entidades de otros estados en relaci√≥n con los abortos legales en California.
+  - [AB 1666](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB1666) busca proteger a las personas o entidades de California de la responsabilidad civil por brindar, ayudar o recibir servicios de aborto en el estado.
+  - [AB 2091](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2091) busca mantener en privado la informaci√≥n m√©dica sobre el aborto, incluso en respuesta a una citaci√≥n o solicitud de otro estado.
+  - [AB 2223](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2223) busca proteger a las personas de responsabilidades penales y civiles cuando pierden un embarazo.
+- En 2023, California promulg√≥ varios proyectos de ley adicionales:
+  - [SB 345](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB345) y [AB 1707] (https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1707) protege a los proveedores y centros de California de la aplicaci√≥n en California de las leyes de otros estados que penalizan o limitan el acceso a los servicios de salud reproductiva
+  - [AB 254](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB254) protege los datos digitales de salud sexual y reproductiva incluidos en las aplicaciones de seguimiento de la salud personal.
+  - [AB 352](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB352) garantiza que los antecedentes m√©dicos electr√≥nicos individuales relacionados con los servicios de atenci√≥n de la salud reproductiva est√©n protegidos para las personas que viajan a California para recibir atenci√≥n ilegal en su estado de origen.
+  - [AB 1720](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1720) aclara que los ultrasonidos deben ofrecerse en centros autorizados o por proveedores autorizados, lo que reduce las oportunidades de usos enga√±osos no-m√©dicos.
+- El Departamento de Servicios de Atenci√≥n M√©dica emiti√≥ una carta para todos los planes (APL) [22-022] (https://www.dhcs.ca.gov/formsandpubs/Documents/MMCDAPLsandPolicyLetters/APL2022/APL22-022.pdf) en la que les recuerda a los planes de salud de atenci√≥n administrada de Medi-Cal que deben:
+  - Cubrir la atenci√≥n de aborto sin imponer obst√°culos de acceso
+  - Permita que las personas inscritas acudan a cualquier proveedor de Medi-Cal para recibir servicios de aborto
+  - Ayudar a las personas inscritas a encontrar un proveedor de servicios de aborto si un proveedor de atenci√≥n m√©dica no ofrece servicios de atenci√≥n del aborto
+  - Pague a los proveedores de servicios de aborto fuera de la red no menos que la tarifa de pago por servicio de Medi-Cal
+- El Departamento de Atenci√≥n M√©dica Administrada emiti√≥ <a href="https://www.dmhc.ca.gov/Portals/0/Docs/OPL/APL%2022-027%20-%20Timely%20Access%20to%20Emergent%20and%20Urgent%20Services%20When%20an%20Enrollee%20is%20Outside%20of%20California%20(11_7_2022).pdf?ver=gUSuuoAmq1l2ibE3R6iOWQ%3d%3d">APL 22-027</a> recordando a todos los planes de salud de California que deben brindar acceso oportuno a los servicios b√°sicos de atenci√≥n m√©dica m√©dicamente necesarios cuando los miembros del plan se encuentran fuera de California. Esto incluye la atenci√≥n del aborto.
+- El Departamento de Servicios de Salud estableci√≥ un programa de pago complementario para las cl√≠nicas comunitarias no hospitalarias que incurren en costos significativos asociados con la prestaci√≥n de servicios de aborto a los beneficiarios de Medi-Cal.
+- El Departamento de Seguros public√≥ el [Bolet√≠n 2022-7] (https://www.insurance.ca.gov/0250-insurers/0300-insurers/0200-bulletins/bulletin-notices-commiss-opinion/upload/Bulletin-2022-7-Coverage-for-Abortion-and-Abortion-Related-Health-Care-Services.pdf) en el que se aclara que:
+  - La atenci√≥n del aborto es un servicio de salud b√°sico.
+  - Los medicamentos para la atenci√≥n del aborto tambi√©n deben estar cubiertos como parte del beneficio de medicamentos recetados para pacientes ambulatorios de la aseguranza
+  - Las farmacias de California estar√°n certificadas para dispensar medicamentos abortivos a principios del 2023.
+  - A partir del 1 de enero del 2023, las aseguradoras no pueden imponer la participaci√≥n en los costos de la atenci√≥n del aborto y los servicios relacionados ni la gesti√≥n o revisi√≥n de la utilizaci√≥n para cubrir los servicios de atenci√≥n del aborto ambulatorio
+- El Departamento de Justicia public√≥ una <a href="https://oag.ca.gov/system/files/attachments/press-docs/Consumer Alert - Abortion Privacy.pdf">consumer alert</a> con las medidas que las personas pueden tomar para proteger mejor su privacidad al acceder a los servicios de aborto.
+- El Departamento de Justicia cre√≥ un nuevo [formulario de quejas de los consumidores] (https://oag.ca.gov/crisis-pregnancy-center-complaint) para los Californianos que han sido v√≠ctimas o objeto de conductas enga√±osas, err√≥nea, injustas o ilegales por parte de cl√≠nicas falsas (tambi√©n conocidas como centros de crisis para embarazos).
 
-- California asignÛ m·s de $200 millones en 2022-23 para apoyar a las personas que buscan atenciÛn al aborto y a los proveedores de servicios de aborto durante varios aÒos fiscales. Estos fondos apoyan las siguientes actividades:
-  - Ayudar a quienes solicitan atenciÛn al aborto con costos de apoyo pr·cticos como viajes, alojamiento y otros costos relacionados
-  - Cubrir la atenciÛn al aborto no asegurada
-  - Apoyar a centros y proveedores de atenciÛn mÈdica
-  - Mejorar la seguridad en los centros de atenciÛn al aborto
-- La legislatura y el gobernador aprobaron varios proyectos de ley:
-  - [El proyecto de ley del senado (Senate Bill, SB) 245](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB245) pone fin a los costos compartidos de los servicios de atenciÛn al aborto.
-  - El [SB 523](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB523) aumenta el acceso a los anticonceptivos, independientemente del gÈnero o del seguro.
-  - El [SB 1142](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB1142) crea el sitio web de acceso al aborto en California, donde el p˙blico puede acceder a informaciÛn sobre los servicios de aborto en el estado, incluyendo con respecto a sus derechos legales, ubicaciÛn de proveedores, apoyo pr·ctico para pacientes y combate contra la desinformaciÛn.
-  - El [SB 1245](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB1245) creÛ un servicio de salud reproductiva piloto en el condado de Los Angeles que explorar· formas innovadoras y colaboraciones para salvaguardar el acceso a la atenciÛn al aborto.
-  - El [SB 1375](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB1375) amplÌa ciertas opciones de capacitaciÛn sobre el aborto para los profesionales de enfermerÌa y las parteras certificadas.
-  - El [AB 657](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB657) acelera la concesiÛn de licencias a los profesionales de la atenciÛn mÈdica que vienen a California a realizar abortos.
-  - El [AB 1918](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB1918) creÛ la beca del cuerpo de salud reproductiva de California (California Reproductive Health Scholarship Corps) para reclutar, formar y retener a diversos profesionales de la salud reproductiva en ·reas desatendidas del estado.
-  - El [AB 2205](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2205) exige que Covered California informe sobre los fondos utilizados para cubrir la atenciÛn al aborto.
-  - El [AB 2134](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2134) creÛ el Programa de Equidad en Salud Reproductiva de California para conceder subvenciones a los proveedores de atenciÛn mÈdica que prestan atenciÛn al aborto no compensado a pacientes.
-  - El [AB 2586](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2586) creÛ el Fondo Libertad y Justicia Reproductiva de California para conceder subvenciones que apoyen la educaciÛn integral en salud sexual y reproductiva, incluida la atenciÛn al aborto, en comunidades desproporcionadamente afectadas.
-  - El [AB 2626](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2626) impide que las juntas de concesiÛn de licencias las suspendan o revoquen ˙nicamente porque un proveedor haya realizado un aborto.
+## Ampliando el acceso a los servicios
 
-## DifusiÛn del modelo de California
+- California asign√≥ m√°s de $200 millones de d√≥lares en 2022-23 para apoyar a las personas que buscan servicios de aborto y a los proveedores de servicios de aborto durante varios a√±os fiscales. Estos fondos:
+  - Ayudar a quienes buscan servicios de aborto con gastos de apoyo pr√°ctico, como viajes, alojamiento y otros costos relacionados
+  - Cubrir los servicios de aborto sin seguro para aumentar el acceso, especialmente en las comunidades desatendidas
+  - Apoyar a los centros y proveedores de atenci√≥n m√©dica
+  - Proporcionar capacitaci√≥n, planes de estudio, becas y condonaci√≥n de pr√©stamos para crear una fuerza laboral diversa de profesionales de la salud reproductiva
+  - Mejorar la seguridad f√≠sica y digital en los centros de servicios de aborto
+- California ha presentado una exenci√≥n federal de la Secci√≥n 1115 de servicios de salud reproductiva para un programa de subvenciones de $200 millones ($15 millones del Fondo General) centrado en apoyar el acceso a la planificaci√≥n familiar y servicios relacionados, la transformaci√≥n del sistema, la capacidad y la sostenibilidad de la red de seguridad de California. Este financiamiento se basa en las inversiones de la Ley de Presupuesto del 2022 en servicios de salud reproductiva y contin√∫a el progreso de California para brindar servicios integrales de planificaci√≥n familiar y servicios relacionados.
+- El Departamento de Servicios de Salud actualiz√≥ sus pol√≠ticas para permitir a los proveedores solicitar el reembolso de los abortos con medicamentos durante un per√≠odo extendido de 77 d√≠as gestacionales para los servicios. Adem√°s, el Departamento estableci√≥ flexibilidades permanentes para COVID-19, incluido el uso de la telesalud para el aborto con medicamentos.
+- California promulg√≥ varios proyectos de ley:
+  - [SB 245](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB245) pone fin a los costos compartidos de los servicios de atenci√≥n del aborto.
+  - [SB 523](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB523) aumenta el acceso a los m√©todos anticonceptivos, independientemente del g√©nero o el Seguro.
+  - [SB 1142](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB1142) crea el sitio web de acceso al aborto de California, donde el p√∫blico puede acceder a informaci√≥n sobre los servicios de aborto en el estado, incluso con respecto a sus derechos legales, la ubicaci√≥n de los proveedores, el apoyo pr√°ctico para los pacientes y la lucha contra la desinformaci√≥n.
+  - [SB 1245](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB1245) cre√≥ un programa piloto de salud reproductiva en el condado de Los √Ångeles que explorar√° formas y colaboraciones innovadoras para salvaguardar el acceso a la atenci√≥n del aborto.
+  - [SB 1375](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB1375) ampl√≠a ciertas opciones de capacitaci√≥n en aborto para enfermeras practicantes y enfermeras parteras certificadas.
+  - [AB 657](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB657) acelera la concesi√≥n de licencias a los profesionales de la salud que vienen a California para realizar abortos.
+  - [AB 1918](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB1918) cre√≥ el Cuerpo de Becas de Salud Reproductiva de California para reclutar, capacitar y retener a diversos profesionales de la salud reproductiva en √°reas desatendidas del Estado.
+  - [AB 2134](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2134) cre√≥ el Programa de Equidad en Salud Reproductiva de California para otorgar subvenciones a proveedores de atenci√≥n m√©dica que brindan atenci√≥n de aborto no compensada a pacientes.
+  - [AB 2205](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2205) exige que Covered California informe sobre los fondos utilizados para cubrir la atenci√≥n del aborto.
+  - [AB 2586](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2586) cre√≥ el Fondo de Justicia y Libertad Reproductiva de California para proporcionar subvenciones que apoyen la educaci√≥n integral sobre salud sexual y reproductiva, incluida la atenci√≥n del aborto, en las comunidades afectadas de manera desproporcionada.
+  - [AB 2626](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2626) impide que las juntas de licencias suspendan o revoquen las licencias √∫nicamente porque un proveedor haya realizado un aborto.
+  - [AB 118](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB118) a√±ade a los farmac√©uticos a la definici√≥n de profesionales de la salud reproductiva, lo que les brinda mayores oportunidades de capacitaci√≥n en atenci√≥n de la salud reproductiva.
+  - [SB 385](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB385) permite que asistentes m√©dicos debidamente capacitados brinden servicios de aborto.
+- California estableci√≥ un Instituto sobre Salud, Derecho y Pol√≠ticas Reproductivas en la Facultad de Derecho de la Universidad de California en Los √Ångeles. 
 
-- California lanzÛ el Compromiso [Multiestatal por la Libertad Reproductiva](https://www.gov.ca.gov/wp-content/uploads/2022/06/Multi-State-Commitment-to-Reproductive-Freedom_Final-1.pdf?emrc=93c93c) con los gobernadores de Oregon y Washington.
-- El [SB 1142](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB1142) autorizÛ la creaciÛn de abortion.ca.gov tanto para aumentar el acceso a informaciÛn fiable y precisa sobre el acceso a la atenciÛn al aborto como para compartir las estrategias de California para mantener y ampliar ese acceso en todo el paÌs.
+## Compartiendo el modelo de California
 
+- En febrero de 2023, California lanz√≥ la [Alianza para la Libertad Reproductiva] (https://www.gov.ca.gov/2023/02/21/twenty-states-announce-historic-governor-led-reproductive-freedom-alliance/), una coalici√≥n no partidista de gobernadores comprometidos con la protecci√≥n y expansi√≥n de la libertad reproductiva, la mayor coalici√≥n de este tipo jam√°s convocada.
+  - Con 22 Gobernadores, la Alianza trabaja en conjunto para fortalecer la libertad reproductiva ante un ataque sin precedentes contra el acceso al aborto y otras formas de atenci√≥n de la salud reproductiva.

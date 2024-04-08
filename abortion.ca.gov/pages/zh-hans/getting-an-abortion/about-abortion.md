@@ -4,7 +4,7 @@ description: 了解什么是人工流产、怀孕阶段、人工流产服务提�
 keywords: 人工流产的定义, 妊娠期, 可存活, 存活能力, 服务提供商
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: zh-hans
 ---
 人工流产是指终止妊娠的手术。这种手术非常常见和安全，由合格的医疗服务提供商操刀。
 

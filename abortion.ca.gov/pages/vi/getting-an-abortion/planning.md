@@ -4,7 +4,7 @@ description: Khi lên kế hoạch phá thai, quý vị sẽ được trợ giú
 keywords: đi lại, chăm sóc trẻ em, làm việc, trường học, quỹ phá thai
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: vi
 ---
 Dưới đây là một số thông tin cần cân nhắc khi lên kế hoạch phá thai.
 

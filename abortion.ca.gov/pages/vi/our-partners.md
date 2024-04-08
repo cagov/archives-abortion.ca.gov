@@ -4,6 +4,6 @@ description:
 keywords:
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: vi
 ---
 Thêm nội dung tại đây

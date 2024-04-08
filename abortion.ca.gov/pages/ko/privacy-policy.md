@@ -4,7 +4,7 @@ description: 캘리포니아주는 개인 정보 권리를 증진하고 보호�
 keywords: 개인정보, 개인정보 보호법
 layout: single-column.njk
 dir: ltr
-locale: en
+locale: ko
 ---
 
 abortion.ca.gov를 호스트하는 캘리포니아 데이터 및 혁신 사무소(ODI)는 캘리포니아 헌법 1조, 1977년 정보 관행법 그리고 기타 주 및 연방 법률에 열거된 개인 정보 보호 권리를 증진하고 보호하기 위해 최선을 다하고 있습니다.

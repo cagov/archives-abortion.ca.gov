@@ -4,7 +4,7 @@ description: Ginagarantiya ng batas ng California ang karapatan sa pagkapribado 
 keywords: mga karapatan sa pagkapribado, pagkapribado ng impormasyong medikal, digital privacy, pagkapribado ng pagpapalaglag
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: tl
 ---
 Naiintindihan namin na maaaring gusto mong panatilihin ang iyong privacy tungkol sa mga serbisyo sa pangangalagang pangkalusugan na nakukuha mo.
 

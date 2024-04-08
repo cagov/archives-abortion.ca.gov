@@ -4,7 +4,7 @@ description: Nhận trợ giúp khi phá thai.
 keywords: tư vấn, trị liệu, hỗ trợ về sức khỏe tinh thần, hỗ trợ
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: vi
 ---
 
 Các biện pháp hỗ trợ về sức khỏe tinh thần hoặc phá thai là những yếu tố quan trọng khi cân nhắc phá thai.

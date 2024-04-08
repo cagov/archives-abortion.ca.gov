@@ -4,7 +4,7 @@ description: Ngay cả khi quý vị không có bảo hiểm hay tiền bạc, v
 keywords: bảo hiểm y tế tư nhân, medi-cal, medicaid, trợ giúp tài chính cho việc phá thai
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: vi
 ---
 Quý vị có nhiều lựa chọn để giúp bao trả chi phí phá thai.
 

@@ -2,7 +2,7 @@ const fs = require("fs");
 
 module.exports = function() {
   let providers = JSON.parse(
-    fs.readFileSync("./src/assets/data/abortionfinder.json", "utf8")
+    fs.readFileSync("./src/assets/data/abortionfinder_2024-03-26.json", "utf8")
   );
 
   let offeringsWeAreConcernedWith = [
@@ -14,10 +14,9 @@ module.exports = function() {
     "surgical_abortion",
   ];
 
+  var filteredProviders = {"clinics":[]};
+
   providers.clinics.forEach((p) => {
-    delete p.id;
-    delete p.abortion_pill_gestational_age_protected;
-    delete p.abortion_procedure_gestational_age_protected;
     if (p.address_2 && p.address_2 != "" && p.address_2.indexOf(" ") < 0) {
       // console.log(p.address_2);
       if (p.address_2.indexOf("#") > -1 && p.address_2.indexOf("&") > -1) {
@@ -27,29 +26,6 @@ module.exports = function() {
         );
       }
     }
-    delete p.address_1;
-    delete p.address_2;
-    delete p.address_private;
-    delete p.city;
-    delete p.country;
-    delete p.docasap_practice_id;
-    delete p.is_whoops_proof;
-    delete p.state;
-    delete p.telemed_consultation_gestational_age_max;
-    delete p.telemed_first_pill_gestational_age_max;
-    delete p.updated_at;
-    delete p.phone;
-    delete p.website_note;
-    delete p.zip;
-    delete p.abortion_pill_gestational_age_max;
-    delete p.abortion_procedure_gestational_age_max;
-    delete p.name;
-    delete p.url;
-    delete p.formatted_zip;
-    delete p.address_private_text_en;
-    delete p.address_private_text_es;
-    delete p.county_fips_code;
-    delete p.other_languages;
     let known_offerings = [];
     p.known_offerings.forEach((o) => {
       if (offeringsWeAreConcernedWith.indexOf(o) > -1) {
@@ -57,10 +33,23 @@ module.exports = function() {
       }
     });
     p.known_offerings = known_offerings;
+    if (p.lat != null && p.lng != null) {
+      var new_rec = {formatted_name:p.formatted_name, 
+                    full_address:p.full_address,
+                    lat:p.lat, lng:p.lng, 
+                    formatted_phone: p.formatted_phone,
+                    formatted_url: p.formatted_url,
+                    known_offerings:p.known_offerings, 
+                    };
+      
+      filteredProviders.clinics.push(new_rec);
+    }
   });
 
   if (!fs.existsSync('./_site/data')) {
     fs.mkdirSync('./_site/data');
   }
-  fs.writeFileSync("./_site/data/abortionfinder.json", JSON.stringify(providers), "utf8");
+  fs.writeFileSync("./_site/data/abortionfinder.json", JSON.stringify(filteredProviders, null, 2), "utf8");
+
 }
+

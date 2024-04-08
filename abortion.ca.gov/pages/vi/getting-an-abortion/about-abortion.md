@@ -4,7 +4,7 @@ description: Tìm hiểu định nghĩa phá thai, các giai đoạn thai kỳ, 
 keywords: định nghĩa phá thai, kỳ ba tháng, có thể sống được, khả năng sống được, các nhà cung cấp dịch vụ
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: vi
 ---
 Phá thai là thủ thuật để chấm dứt thai kỳ. Đây là thủ thuật rất phổ biến và an toàn khi được nhà cung cấp dịch vụ chăm sóc sức khỏe đủ điều kiện thực hiện.
 

@@ -4,7 +4,7 @@ description: 有些社群對於取得人工流產照護有獨特的需求。
 keywords: 移民、無證移民、英文為第二語言者
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: zh-hant
 ---
 有些社群對於取得人工流產照護有獨特的需求。
 

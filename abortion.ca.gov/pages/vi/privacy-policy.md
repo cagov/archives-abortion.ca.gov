@@ -4,7 +4,7 @@ description: Tiểu Bang California cam kết thúc đẩy và bảo vệ quyề
 keywords: thông tin cá nhân, luật về quyền riêng tư
 layout: single-column.njk
 dir: ltr
-locale: en
+locale: vi
 ---
 
 Là đơn vị lưu trữ và quản lý trang web abortion.ca.gov, Văn Phòng Dữ Liệu & Đổi Mới (Office of Data & Innovation, ODI) California cam kết thúc đẩy và bảo vệ quyền riêng tư của các cá nhân như được nêu rõ trong Điều 1 của Hiến Pháp California, Đạo Luật Thực Hành Thông Tin năm 1977 cũng như các luật khác của tiểu bang và liên bang.

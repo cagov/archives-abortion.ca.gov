@@ -4,7 +4,7 @@ description: 이 웹사이트는 여러 언어로 제공됩니다. 웹사이트�
 keywords: 번역, 스페인어, 중국어, 타갈로그어, 베트남어, 한국어
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: ko
 ---
 
 우리는 이 웹사이트의 정보에 대한 포괄적인 접근을 제공하는 것을 중요하게 생각합니다. 여기에는 언어 접근이 포함됩니다.

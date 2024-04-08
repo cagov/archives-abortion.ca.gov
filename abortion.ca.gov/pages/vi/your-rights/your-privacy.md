@@ -4,7 +4,7 @@ description: Luật pháp California đảm bảo quyền riêng tư cho tất c
 keywords: các quyền riêng tư, tính riêng tư của thông tin y tế, quyền riêng tư kỹ thuật số, quyền riêng tư phá thai
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: vi
 ---
 Chúng tôi hiểu rằng quý vị cần duy trì tính riêng tư của các dịch vụ chăm sóc sức khỏe mà quý vị nhận được.
 

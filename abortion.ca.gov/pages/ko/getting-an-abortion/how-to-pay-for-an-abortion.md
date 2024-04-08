@@ -4,7 +4,7 @@ description: 보험이나 돈이 없더라도 캘리포니아에서 낙태 비�
 keywords: 민간 건강 보험, medi-cal, medicaid, 낙태 재정적 지원
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: ko
 ---
 낙태 비용을 충당하는 데 도움이 되는 많은 옵션이 있습니다.
 

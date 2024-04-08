@@ -4,7 +4,7 @@ description: 一些社区在获得人工流产护理服务方面可能有独特�
 keywords: 移民, 无身份人口, 英语是第二语言
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: zh-hans
 ---
 一些社区在获得人工流产护理服务方面可能有独特的需求。
 

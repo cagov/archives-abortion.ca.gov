@@ -4,7 +4,7 @@ description: 加州法律保障加州所有人的隐私权。其中包括未经�
 keywords: 隐私权, 医疗信息隐私, 数字隐私, 人工流产隐私
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: zh-hans
 ---
 我们了解到，您可能希望保护自己所接受的医疗服务的隐私。
 

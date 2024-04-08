@@ -461,6 +461,28 @@ module.exports = {
     location: "Homepage",
   },
 
+  "People seeking medication abortions": {
+    en: "People seeking medication abortions",
+    es: "Personas que buscan abortos con medicamentos",
+    ko: "약물 낙태를 찾는 사람들",
+    tl: "Mga taong naghahanap ng pagpapalaglag sa pamamagitan ng gamot",
+    vi: "Những người tìm kiếm phá thai thuốc",
+    "zh-hans": "寻求药流的人群",
+    "zh-hant": "尋求藥物流產的人群",
+    location: "Homepage",
+  },
+
+  "Providers and pharmacists who need abortion medication": {
+    en: "Providers and pharmacists who need abortion medication",
+    es: "Proveedores y farmacéuticos que necesitan medicamentos para el aborto",
+    ko: "낙태 약물이 필요한 제공자 및 약사",
+    tl: "Mga provider at parmasyutiko na nangangailangan ng gamot sa pagpapalaglag",
+    vi: "Những nhà cung cấp và nhà dược học cần thuốc phá thai",
+    "zh-hans": "需要人工流产药物的服务提供者和药剂师",
+    "zh-hant": "需要人工流產藥物的醫療院所及藥師",
+    location: "Homepage",
+  },
+
   "Information for specific groups": {
     en: "Information for specific groups",
     es: "Información para grupos específicos",

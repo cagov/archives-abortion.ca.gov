@@ -4,7 +4,7 @@ description: Learn about what an abortion is, pregnancy stages, types of abortio
 keywords: abortion definition, trimester, viable, viability, providers
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: es
 ---
 Un aborto es un procedimiento que pone fin a un embarazo. Es un procedimiento muy común y seguro cuando lo realiza un proveedor de atención médica calificado.
 

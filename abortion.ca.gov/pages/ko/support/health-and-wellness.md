@@ -4,7 +4,7 @@ description: 낙태할 때 지원을 받으십시오.
 keywords: 상담, 치료, 정서적 지원, 지원
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: ko
 ---
 
 정서적 건강 또는 낙태 지원은 낙태를 고려할 때 중요한 요소입니다.

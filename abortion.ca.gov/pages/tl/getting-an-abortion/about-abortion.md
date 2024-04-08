@@ -4,7 +4,7 @@ description: Alamin kung ano ang pagpapalaglag, mga yugto ng pagbubuntis, mga ur
 keywords: kahulugan ng aborsyon, trimester, viable. viability, mga provider
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: tl
 ---
 Ang pagpapalaglag ay isang pamamaraang tumatapos sa pagbubuntis. Ito ay isang pangkaraniwan at ligtas na pamamaraan kapag ginawa ng isang kwalipikadong provider ng pangangalagang pangkalusugan.
 

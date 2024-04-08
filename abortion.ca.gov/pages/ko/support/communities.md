@@ -4,7 +4,7 @@ description: 일부 커뮤니티에는 낙태 치료를 받는 데 고유한 요
 keywords: 이민자, 서류미비자, 제2외국어로서의 영어
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: ko
 ---
 일부 커뮤니티에는 낙태 치료를 받는 데 고유한 요구 사항이 있을 수 있습니다.
 

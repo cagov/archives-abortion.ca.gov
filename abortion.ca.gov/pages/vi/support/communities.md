@@ -4,7 +4,7 @@ description: Một số cộng đồng có thể có nhu cầu đặc biệt tro
 keywords: người nhập cư, không có giấy tờ, tiếng Anh là ngôn ngữ thứ hai
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: vi
 ---
 Một số cộng đồng có thể có nhu cầu đặc biệt trong việc tiếp cận dịch vụ chăm sóc phá thai.
 

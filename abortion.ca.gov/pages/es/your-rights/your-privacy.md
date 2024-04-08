@@ -1,61 +1,61 @@
 ---
 title: Su privacidad
-description: La ley de California garantiza el derecho a la privacidad de todas las personas en California. Esto incluye el derecho a tener un aborto sin el consentimiento de nadie más.
-keywords: derechos de privacidad, privacidad de la información médica, privacidad digital, privacidad del aborto
+description: La ley de California garantiza el derecho a la privacidad de todas las personas en California. Esto incluye el derecho a tener un aborto sin el consentimiento de nadie mï¿½s.
+keywords: derechos de privacidad, privacidad de la informaciï¿½n mï¿½dica, privacidad digital, privacidad del aborto
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: es
 ---
-Entendemos que quiera mantener su privacidad sobre los servicios de atención médica que recibe.
+Entendemos que quiera mantener su privacidad sobre los servicios de atenciï¿½n mï¿½dica que recibe.
 
-Este sitio web es un espacio seguro para encontrar información sobre el aborto. Su información personal no se guarda ni se rastrea. Visite nuestras [condiciones de uso](/use-policy/) y [política de privacidad](/privacy-policy/) para conocer la información limitada que recopilamos para que el sitio web funcione correctamente.
+Este sitio web es un espacio seguro para encontrar informaciï¿½n sobre el aborto. Su informaciï¿½n personal no se guarda ni se rastrea. Visite nuestras [condiciones de uso](/use-policy/) y [polï¿½tica de privacidad](/privacy-policy/) para conocer la informaciï¿½n limitada que recopilamos para que el sitio web funcione correctamente.
 
 ## Su derecho a la privacidad en California
 
 La [Ley de California](https://oag.ca.gov/reprorights) garantiza el derecho a la privacidad de todas las personas en California. Esto incluye el derecho a:
 
-- Elegir abortar sin el consentimiento de nadie más
-- Proporcionar atención al aborto sin sufrir acoso, amenazas o actos de violencia
-- Información personal protegida tanto para los pacientes como para los proveedores
+- Elegir abortar sin el consentimiento de nadie mï¿½s
+- Proporcionar atenciï¿½n al aborto sin sufrir acoso, amenazas o actos de violencia
+- Informaciï¿½n personal protegida tanto para los pacientes como para los proveedores
 
 ## Si vive fuera de California
 
-Es importante proteger su [privacidad digital](#digital-privacy). Esto puede ayudar a evitar que otros accedan a la información sobre su aborto.
+Es importante proteger su [privacidad digital](#digital-privacy). Esto puede ayudar a evitar que otros accedan a la informaciï¿½n sobre su aborto.
 
-## Si es menor de 18 años
+## Si es menor de 18 aï¿½os
 
-En California, si es menor de edad tiene derecho a dar su consentimiento para un aborto por sí misma. No necesita el permiso de sus padres, su tutor, su médico o cualquier otra persona.
+En California, si es menor de edad tiene derecho a dar su consentimiento para un aborto por sï¿½ misma. No necesita el permiso de sus padres, su tutor, su mï¿½dico o cualquier otra persona.
 
-Llame a la [línea de apoyo legal Repro](https://www.reprolegalhelpline.org/) al 844-868-2812 para que le asesoren sobre las cuestiones legales en los distintos estados cuando se somete a un aborto siendo menor de edad. También puede llenar este [formulario seguro en línea](https://www.reprolegalhelpline.org/sma-contact-the-helpline/#secure-form).
+Llame a la [lï¿½nea de apoyo legal Repro](https://www.reprolegalhelpline.org/) al 844-868-2812 para que le asesoren sobre las cuestiones legales en los distintos estados cuando se somete a un aborto siendo menor de edad. Tambiï¿½n puede llenar este [formulario seguro en lï¿½nea](https://www.reprolegalhelpline.org/sma-contact-the-helpline/#secure-form).
 
 ### Informar a los padres o tutores
 
-Por lo general, los proveedores de atención médica no pueden informar a sus padres, a su tutor o a cualquier otra persona de que ha abortado.
+Por lo general, los proveedores de atenciï¿½n mï¿½dica no pueden informar a sus padres, a su tutor o a cualquier otra persona de que ha abortado.
 
-La excepción es si el embarazo implica maltrato de menores, incluido el maltrato físico o sexual. En esos casos, el proveedor tiene que denunciar el maltrato a la policía o a las autoridades de maltrato a menores. Estas autoridades pueden comunicarse con su padre o tutor.
+La excepciï¿½n es si el embarazo implica maltrato de menores, incluido el maltrato fï¿½sico o sexual. En esos casos, el proveedor tiene que denunciar el maltrato a la policï¿½a o a las autoridades de maltrato a menores. Estas autoridades pueden comunicarse con su padre o tutor.
 
 ### Faltar a la escuela
 
-En California, la escuela no puede notificar a sus padres o a su tutor que va a dejar la escuela para someterse a un aborto si decide compartir la razón médica específica de su ausencia. La escuela tampoco puede exigirle que obtenga primero el permiso de sus padres o su tutor.
+En California, la escuela no puede notificar a sus padres o a su tutor que va a dejar la escuela para someterse a un aborto si decide compartir la razï¿½n mï¿½dica especï¿½fica de su ausencia. La escuela tampoco puede exigirle que obtenga primero el permiso de sus padres o su tutor.
 
 Conozca sus [derechos como estudiante](https://www.aclusocal.org/know-your-rights/abortion-care-california#minors).
 
-## Información sobre seguros
+## Informaciï¿½n sobre seguros
 
-Si usted está en el plan de salud de otra persona en California, su información sobre el aborto puede no ser privada. Por ejemplo, si obtiene su seguro médico a través de su padre o cónyuge.
+Si usted estï¿½ en el plan de salud de otra persona en California, su informaciï¿½n sobre el aborto puede no ser privada. Por ejemplo, si obtiene su seguro mï¿½dico a travï¿½s de su padre o cï¿½nyuge.
 
 Puede presentar una *Solicitud de comunicaciones confidenciales* a su proveedor de seguro para:
 
-- Mantener la privacidad de su información
-- Enviar todas las comunicaciones relacionadas con el aborto a una dirección específica
+- Mantener la privacidad de su informaciï¿½n
+- Enviar todas las comunicaciones relacionadas con el aborto a una direcciï¿½n especï¿½fica
 
-Envíe una solicitud a través de [Mi salud Mi información](https://myhealthmyinfo.org/).
+Envï¿½e una solicitud a travï¿½s de [Mi salud Mi informaciï¿½n](https://myhealthmyinfo.org/).
 
 ## Privacidad digital
 
-Estos son los recursos que le ayudarán a mantener la privacidad de su actividad en línea.
+Estos son los recursos que le ayudarï¿½n a mantener la privacidad de su actividad en lï¿½nea.
 
 - [Digital Defense Fund](https://digitaldefensefund.org/ddf-guides/abortion-privacy/)
-- [Línea de apoyo legal Repro](https://www.reprolegalhelpline.org/internet-safety/)
+- [Lï¿½nea de apoyo legal Repro](https://www.reprolegalhelpline.org/internet-safety/)
 - [Electronic Frontier Foundation](https://www.eff.org/deeplinks/2022/06/security-and-privacy-tips-people-seeking-abortion)
 

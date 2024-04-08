@@ -4,7 +4,7 @@ description: 이 약관은 귀하가 이 웹사이트를 사용할 때 동의하
 keywords: 사용, 사용 정책, 약관
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: ko
 ---
 
 abortion.ca.gov 웹사이트를 방문하여 이용 약관을 검토해 주셔서 감사합니다. 귀하는 이용 약관이 abortion.ca.gov 웹사이트 사용에 적용되며 캘리포니아 [개인 정보 정책](/privacy-policy/)이 abortion.ca.gov 웹사이트 사용에 적용된다는 데 동의합니다. 캘리포니아는 귀하가 abortion.ca.gov 웹사이트 사용과 관련된 정보의 수집, 사용, 보안 및 접근에 대해 알기를 바랍니다.  이 웹사이트를 방문함으로써 귀하는 본 이용 약관에 설명된 정책 및 관행에 동의하는 것입니다.

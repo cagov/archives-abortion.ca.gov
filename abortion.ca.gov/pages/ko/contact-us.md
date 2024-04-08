@@ -4,6 +4,6 @@ description:
 keywords:
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: ko
 ---
 여기에 컨텐츠 추가

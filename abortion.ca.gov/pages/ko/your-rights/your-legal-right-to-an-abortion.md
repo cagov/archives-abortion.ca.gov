@@ -4,7 +4,7 @@ description: 캘리포니아에서는 생존 가능성이 있기 전에 또는 �
 keywords: 권리, 법, 법률, 낙태 거부, 낙태법
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: ko
 ---
 
 캘리포니아 법에 따라 캘리포니아에 있는 임신한 사람은 생존 가능성 이전에 낙태를 선택할 수 있는 법적 권리가 있습니다.  의사가 극단적인 의학적 조치 없이 태아가 자궁 밖에서 살 수 있다고 판단하면 임신이 가능해집니다.

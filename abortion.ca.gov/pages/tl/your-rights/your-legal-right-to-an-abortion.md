@@ -4,7 +4,7 @@ description: Sa California, mayroon kang legal na karapatang piliin na magpalagl
 keywords: karapatan, batas, batas, tumanggi sa pagpapalaglag, mga batas sa pagpapalaglag
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: tl
 ---
 
 Sa ilalim ng batas ng California, ang sinuman sa California na buntis ay may legal na karapatang piliing magpalaglag.  Maituturing na viable ang pagbubuntis kapag natukoy ng doktor na ang fetus ay mabubuhay sa labas ng matris nang walang matinding medikal na hakbang.

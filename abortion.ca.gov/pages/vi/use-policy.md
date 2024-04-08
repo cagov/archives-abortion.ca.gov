@@ -4,7 +4,7 @@ description: Đây là những điều khoản quý vị đồng ý khi sử d�
 keywords: sử dụng, chính sách sử dụng, điều kiện
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: vi
 ---
 
 Cảm ơn quý vị đã truy cập trang web abortion.ca.gov và xem xét Thỏa Thuận Điều Kiện Sử Dụng. Quý vị đồng ý rằng các điều khoản của Điều Kiện Sử Dụng chi phối việc quý vị sử dụng trang web abortion.ca.gov và [Chính Sách Quyền Riêng Tư](/privacy-policy/) của Tiểu Bang California cũng chi phối việc quý vị sử dụng trang web abortion.ca.gov. California muốn quý vị biết về việc thu thập, sử dụng, bảo mật và truy cập thông tin liên quan đến việc sử dụng trang web abortion.ca.gov.  Bằng cách truy cập trang web này, quý vị chấp nhận các chính sách và thông lệ được mô tả trong Thỏa Thuận Điều Kiện Sử Dụng này.

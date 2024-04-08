@@ -4,7 +4,7 @@ description: 加州法律保障所有加州居民的隱私權。其中包括不�
 keywords: 隱私權, 醫療資訊隱私, 數位隱私, 人工流產隱私
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: zh-hant
 ---
 對於您獲取的健康護理服務，我們了解您可能想要保留隱私。
 

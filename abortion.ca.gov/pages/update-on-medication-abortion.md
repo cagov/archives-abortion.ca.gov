@@ -28,25 +28,3 @@ For individuals seeking a medication abortion with Medi-Cal coverage, the Califo
 ### What is the American College of Obstetricians and Gynecologists’ stance on the safety and efficacy of a misoprostol-only medication abortion?
 
 American College of Obstetricians and Gynecologists (ACOG) and others have found that [misoprostol-only medication abortion is safe and effective](https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/10/medication-abortion-up-to-70-days-of-gestation). This form of medication abortion is used both nationally and internationally. ACOG has also released [this statement](https://www.acog.org/news/news-releases/2023/04/acog-condemns-court-decision-overturning-fda-approval-mifepristone) regarding the recent federal court ruling.
-
-### How does a pharmacy or provider get access to the state’s stockpile?
-
-Governor Gavin Newsom [announced](https://www.gov.ca.gov/2023/04/10/california-announces-emergency-stockpile-of-abortion-medication-defending-against-extreme-texas-court-ruling/) that California has secured Misoprostol in advance of the court ruling, through CalRx, helping ensure that Californians continue to have access to medication abortion and essential reproductive healthcare. The Department of Health Care Access and Information (HCAI) in coordination with the Department of Public Health (CDPH) will help both pharmacies and providers gain access to the reserve of misoprostol as needed. 
-
-If a pharmacy or provider has exhausted all avenues through resource sharing partnerships and multiple vendor contacts to obtain misoprostol on their own, they should submit a request through the Medical Health Operational Area Coordination (MHOAC) program (CA HSC §17i97.153). HCAI and CDPH will work together to evaluate and distribute the drug to approved entities within 7-10 business days. To start your request, contact your county's MHOAC and provide the following information:
-
-1.	Licensed provider/organization name
-2.	License number
-3.	Primary Point of Contact Name and Phone #
-4.	Secondary Point of Contact Name and Phone #
-5.	Shipping address
-6.	Receiving hours
-7.	Quantity requested (min: 1 bottle of 60 tablets; max: 10 bottles of 60 tablets)
-
-### What criteria will the state use to fulfill requests from pharmacies or providers?
-
-As with all requests submitted through the state’s mutual aid system, the state will evaluate each request to determine what supply chain issues the pharmacy or provider is experiencing and determine the location of the pharmacy or provider to ensure the reserve is used to equitably increase access.
-
-### Will the state provide the medication for free to pharmacies and providers?
-
-The state will make the reserve of the medication free of charge to pharmacies and providers whose requests are approved and fulfilled through the state’s mutual aid system.

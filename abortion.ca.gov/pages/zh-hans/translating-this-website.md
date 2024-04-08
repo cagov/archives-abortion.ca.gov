@@ -4,7 +4,7 @@ description: 此网站提供多种语言版本。了解如何将此网站翻译�
 keywords: 翻译, 西班牙语, 中文, 他加禄语, 越南语, 韩语
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: zh-hans
 ---
 
 我们关心的是提供对此网站上信息的包容性访问。包括语言访问。

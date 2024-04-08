@@ -4,7 +4,7 @@ description: 本網站提供多種語言版本。了解如何將網站翻譯成�
 keywords: 翻譯, 西班牙文, 中文, 他加祿文, 越南文, 韓文
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: zh-hant
 ---
 
 對於民眾能否在此網站上使用專屬的資訊，我們非常重視。其中包括語言使用性。

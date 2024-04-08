@@ -8,16 +8,17 @@ on:
       - reopened
 jobs:
   build_deploy:
+    if: github.actor != 'dependabot'
     runs-on: ubuntu-latest
     steps:
       - uses: n1hility/cancel-previous-runs@v2
-        with: 
+        with:
           token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/checkout@master
-      - name: Use Node.js 16
+      - name: Use Node.js 21
         uses: actions/setup-node@v1
         with:
-          node-version: 16
+          node-version: 21
       - name: Get branch name (merge)
         if: github.event_name != 'pull_request'
         shell: bash
@@ -59,9 +60,6 @@ jobs:
         with:
           message: |
             Preview site available at [${{ env.URLSAFE_BRANCH_NAME }}.pr.abortion.ca.gov](https://${{ env.URLSAFE_BRANCH_NAME }}.pr.abortion.ca.gov/).
-
-            Username: odiandfriends
-            Password: OjCcq7JKH8W616upOE0F
           repo-token: ${{ secrets.GITHUB_TOKEN }}
-          repo-token-user-login: 'github-actions[bot]'
+          repo-token-user-login: "github-actions[bot]"
           allow-repeats: false

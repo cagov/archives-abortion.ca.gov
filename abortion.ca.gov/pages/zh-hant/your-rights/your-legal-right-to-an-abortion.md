@@ -4,7 +4,7 @@ description: 在加州，您有合法權利選擇在胎兒具有存活力之前�
 keywords: 權利, 法, 法律, 拒絕人工流產, 人工流產法律
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: zh-hant
 ---
 
 依據加州法律，加州任何孕婦均享有法律權利，可選擇在胎兒有存活力之前進行人工流產。醫生認定胎兒在離開子宮後，不需強力醫療措施介入即可存活下來，即屬可存活妊娠。

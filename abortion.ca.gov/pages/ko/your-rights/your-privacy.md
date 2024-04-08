@@ -4,7 +4,7 @@ description: 캘리포니아 법은 캘리포니아에 거주하는 모든 사�
 keywords: 개인 정보 권리, 의료 정보 보호, 디지털 개인 정보, 낙태 개인 정보
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: ko
 ---
 우리는 귀하가 받는 건강 관리 서비스에 대한 개인 정보를 유지하기를 원할 수 있음을 이해합니다.
 

@@ -4,7 +4,7 @@ description: 낙태를 계획할 때 숙박, 교통, 식사 및 보육에 대한
 keywords: 여행, 육아, 직장, 학교, 낙태 펀드
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: ko
 ---
 다음은 낙태를 계획할 때 고려해야 할 몇 가지 사항입니다.
 

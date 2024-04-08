@@ -4,7 +4,7 @@ description: Các lựa chọn phá thai dành cho quý vị có thể khác nha
 keywords: phá thai bằng thuốc, phá thai tại phòng khám
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: vi
 ---
 Có hai lựa chọn phá thai chính: *phá thai bằng thuốc* và *phá thai tại phòng khám*. Các lựa chọn dành cho quý vị có thể khác nhau tùy theo [giai đoạn thai kỳ](/getting-an-abortion/about-abortion/#pregnancy-stages) và nhà cung cấp dịch vụ mà quý vị chọn.
 

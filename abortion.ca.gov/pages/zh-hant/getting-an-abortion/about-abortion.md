@@ -4,7 +4,7 @@ description: 了解什麼是人工流產、孕程、人工流產醫療院所類�
 keywords: 人工流產定義, 孕期, 可存活, 存活性, 醫療院所
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: zh-hant
 ---
 人工流產是一種終止妊娠的程序。若由合格的健康護理醫療院所執行，這是很尋常且安全的程序。
 

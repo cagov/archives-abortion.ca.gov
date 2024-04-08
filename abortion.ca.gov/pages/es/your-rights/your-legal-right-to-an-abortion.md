@@ -4,54 +4,54 @@ description: En California, usted tiene el derecho legal de optar por un aborto 
 keywords: derechos, ley, leyes, aborto denegado, leyes de aborto
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: es
 ---
 
-De acuerdo con la ley de California, cualquier persona embarazada tiene el derecho legal de elegir un aborto antes de la viabilidad.  Un embarazo se convierte en viable cuando un médico determina que el feto podría vivir fuera del útero sin medidas médicas extremas.
+De acuerdo con la ley de California, cualquier persona embarazada tiene el derecho legal de elegir un aborto antes de la viabilidad.ï¿½ Un embarazo se convierte en viable cuando un mï¿½dico determina que el feto podrï¿½a vivir fuera del ï¿½tero sin medidas mï¿½dicas extremas.
 
-También puede abortar en California en cualquier momento para proteger su vida o su salud.
+Tambiï¿½n puede abortar en California en cualquier momento para proteger su vida o su salud.
 
-En California, también tiene [derecho a la privacidad](/your-rights/your-privacy/) si decide abortar.
+En California, tambiï¿½n tiene [derecho a la privacidad](/your-rights/your-privacy/) si decide abortar.
 
-La Unión Estadounidense por las Libertades Civiles (American Civil Liberties Union, ACLU) del norte de California tiene un [resumen sobre el derecho al aborto en California](https://www.aclunc.org/our-work/know-your-rights/know-your-rights-abortion-access-california).
+La Uniï¿½n Estadounidense por las Libertades Civiles (American Civil Liberties Union, ACLU) del norte de California tiene un [resumen sobre el derecho al aborto en California](https://www.aclunc.org/our-work/know-your-rights/know-your-rights-abortion-access-california).
 
 ## Si vive fuera de California
 
 ### Viaje a California
 
-No es necesario ser residente de California para recibir atención al aborto en el estado. Puede viajar a California si no puede obtener la atención al aborto que necesita en su estado.
+No es necesario ser residente de California para recibir atenciï¿½n al aborto en el estado. Puede viajar a California si no puede obtener la atenciï¿½n al aborto que necesita en su estado.
 
-## Si es menor de 18 años
+## Si es menor de 18 aï¿½os
 
-En California, las personas de cualquier edad tienen derecho a dar su consentimiento de forma independiente a su propia atención al aborto.
+En California, las personas de cualquier edad tienen derecho a dar su consentimiento de forma independiente a su propia atenciï¿½n al aborto.
 
-- La [American Civil Liberties Union del sur de California](https://www.aclusocal.org/know-your-rights/abortion-care-california#minors) responde a preguntas sobre los derechos y responsabilidades legales de los adolescentes en relación con el sexo, el embarazo y la paternidad en California.
-- El Proyecto de equidad en salud reproductiva para jóvenes en crianza temporal tiene una [hoja informativa sobre sus derechos](https://fosterreprohealth.org/fact-sheets-know-your-rights/) como joven en crianza temporal en California.
+- La [American Civil Liberties Union del sur de California](https://www.aclusocal.org/know-your-rights/abortion-care-california#minors) responde a preguntas sobre los derechos y responsabilidades legales de los adolescentes en relaciï¿½n con el sexo, el embarazo y la paternidad en California.
+- El Proyecto de equidad en salud reproductiva para jï¿½venes en crianza temporal tiene una [hoja informativa sobre sus derechos](https://fosterreprohealth.org/fact-sheets-know-your-rights/) como joven en crianza temporal en California.
 
 ## Su derecho a los servicios de aborto
 
-Aunque los proveedores pueden negarse a prestarle servicios de aborto basándose en sus creencias personales, no tienen el derecho legal de imponerle sus creencias o impedirle que aborte.
+Aunque los proveedores pueden negarse a prestarle servicios de aborto basï¿½ndose en sus creencias personales, no tienen el derecho legal de imponerle sus creencias o impedirle que aborte.
 
 [Encuentre un proveedor de abortos](/find-a-provider/) en California que satisfaga sus necesidades.
 
-## Utilización del seguro
+## Utilizaciï¿½n del seguro
 
-La mayoría de los planes de seguros privados en California cubren el aborto. Según la ley de California, la atención al aborto es una atención médica básica. Esto significa que muchos planes están obligados a cubrir la atención al aborto.
+La mayorï¿½a de los planes de seguros privados en California cubren el aborto. Segï¿½n la ley de California, la atenciï¿½n al aborto es una atenciï¿½n mï¿½dica bï¿½sica. Esto significa que muchos planes estï¿½n obligados a cubrir la atenciï¿½n al aborto.
 
 Algunos planes de seguros privados no cubren el aborto. Consulte con su plan para saber si lo hacen.
 
 Todos los planes de Medi-Cal cubren el aborto, a menudo sin costo alguno para usted.
 
-Obtenga más información sobre [cómo pagar un aborto](/getting-an-abortion/how-to-pay-for-an-abortion/), incluso a través de Medi-Cal y otras ayudas financieras.
+Obtenga mï¿½s informaciï¿½n sobre [cï¿½mo pagar un aborto](/getting-an-abortion/how-to-pay-for-an-abortion/), incluso a travï¿½s de Medi-Cal y otras ayudas financieras.
 
 ## Ayuda legal
 
-Póngase en contacto con la [línea de apoyo legal Repro](https://www.reprolegalhelpline.org/) para obtener asesoría sobre su estado y los problemas legales a los que puede enfrentarse.
+Pï¿½ngase en contacto con la [lï¿½nea de apoyo legal Repro](https://www.reprolegalhelpline.org/) para obtener asesorï¿½a sobre su estado y los problemas legales a los que puede enfrentarse.
 
 - Llame al <a href="tel:+1-844-868-2812">844-868-2812</a>
-- Llene este [formulario seguro en línea](https://www.reprolegalhelpline.org/sma-contact-the-helpline/#secure-form).
+- Llene este [formulario seguro en lï¿½nea](https://www.reprolegalhelpline.org/sma-contact-the-helpline/#secure-form).
 
-## Qué medidas está tomando California
+## Quï¿½ medidas estï¿½ tomando California
 
-California ha emprendido una [gran variedad de acciones, incluida la aprobación de nuevas leyes](/your-rights/state-action/), para proteger los derechos y el acceso al aborto.
+California ha emprendido una [gran variedad de acciones, incluida la aprobaciï¿½n de nuevas leyes](/your-rights/state-action/), para proteger los derechos y el acceso al aborto.
 

@@ -4,7 +4,7 @@ description: Available ang website na ito sa iba't ibang wika. Alamin kung paano
 keywords: pagsasaling-wika, Espanyol, Chinese, Tagalog, Vietnamese, Korean
 layout: sidebar-with-content.njk
 dir: ltr
-locale: en
+locale: tl
 ---
 
 Pinapahalagahan namin ang pagbibigay ng inclusive access sa impormasyon sa website na ito. Kasama diyan ang pag-access sa wika.
